@@ -241,7 +241,7 @@ h1 {
   flex: 1; display: flex; align-items: center; justify-content: center;
   perspective: 1600px; z-index: 2;
   animation: fadeUp .9s .2s ease both;
-  margin-top: 4rem;
+  margin-top: 10rem;
 }
 
 /* ══════════════════════════════════════════
@@ -266,7 +266,7 @@ h1 {
   width: 0; height: 0;
   transform-style: preserve-3d;
   /* Starting position for 3D model */
-  transform: rotateX(25deg) rotateY(-25deg);
+  transform: rotateX(22deg) rotateY(-20deg);
 }
 
 /* 3D CUBE FACES */
@@ -704,6 +704,7 @@ footer {
     <a href="#skills">skills</a>
     <a href="#projects">projects</a>
     <a href="#achievements">achievements</a>
+    <a href="Manish_s_Resume%20(1).pdf" target="_blank">resume</a>
     <a href="#contact">contact</a>
   </div>
   <a href="mailto:yadavmanish20092004@gmail.com" class="nav-cta">hire_me</a>
@@ -1036,10 +1037,10 @@ makeKeys('kb5', [1.5,1,1,6,1,1,1.5]);
 ════════════════════════════════════════════ */
 const scene = document.getElementById('laptopScene');
 const wrapper = document.getElementById('laptopWrapper');
-let targetRX = 25, targetRY = -25, curRX = 25, curRY = -25;
+let targetRX = 22, targetRY = -20, curRX = 22, curRY = -20;
 let isDragging = false;
 let startX = 0, startY = 0;
-let baseRY = -25, baseRX = 25;
+let baseRY = -20, baseRX = 22;
 
 scene.addEventListener('mousedown', e => {
   if (e.target.tagName === 'INPUT' || e.target.closest('.terminal-app')) return;
@@ -1076,10 +1077,10 @@ document.addEventListener('mouseup', () => {
 
 scene.addEventListener('dblclick', (e) => {
   if (e.target.tagName === 'INPUT' || e.target.closest('.terminal-app')) return;
-  baseRY = -25;
-  baseRX = 25;
-  targetRY = -25;
-  targetRX = 25;
+  baseRY = -20;
+  baseRX = 22;
+  targetRY = -20;
+  targetRX = 22;
 });
 
 (function animLaptop() {
